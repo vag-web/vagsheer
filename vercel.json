@@ -2,7 +2,7 @@
  "$schema": "https://openapi.vercel.sh/vercel.json",
  "framework": null,
  "installCommand": "echo skip",
- "buildCommand": "mkdir -p site_out && for i in 1 2 3; do curl -fsSL https://github.com/vag-web/vagsheer/releases/download/site-v1/site-$i.tar.gz -o s.tgz && tar -xzf s.tgz -C site_out || exit 1; done && test -f site_out/index.html",
+ "buildCommand": "rm -rf files && tar -xzf update.tar.gz && sh build.sh",
  "outputDirectory": "site_out",
  "trailingSlash": true,
  "redirects": [
